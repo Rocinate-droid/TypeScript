@@ -1,0 +1,12 @@
+[
+  {
+    "timestamp": "2026-07-26T10:05:12Z",
+    "level": "ERROR",
+    "message": "Database connection timeout"
+  },
+  {
+    "timestamp": "2026-07-26T10:15:00Z",
+    "level": "ERROR",
+    "message": "Failed to write to disk"
+  }
+]

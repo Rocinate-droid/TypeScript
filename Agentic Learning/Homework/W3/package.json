@@ -1,0 +1,22 @@
+{
+  "name": "w3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/uuid": "^10.0.0",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "uuid": "^14.0.3",
+    "vitest": "^5.0.5",
+    "zod": "^4.6.7"
+  }
+}
